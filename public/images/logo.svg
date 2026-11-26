@@ -1,3 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <image width="64" height="64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAvXklEQVR42sW7Z5QV1bY2/Ky1q"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="30" fill="#0B2A5B"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#F5C518" stroke-width="2"/>
+  <text x="32" y="28" text-anchor="middle" fill="#fff" font-size="9" font-family="sans-serif" font-weight="700">АВТОЭМИР</text>
+  <text x="32" y="46" text-anchor="middle" fill="#F5C518" font-size="7" font-family="sans-serif">АВТОШКОЛА</text>
 </svg>

@@ -11,6 +11,7 @@ import {
 } from "@/components/site/live-stats";
 import { BookingForm } from "@/components/site/booking-form";
 import { ServicesSection } from "@/components/site/services";
+import { BrandLockup } from "@/components/site/logo";
 import { field, t } from "@/lib/i18n";
 import { useSiteContent } from "@/lib/site-content";
 import { telLink, waLink } from "@/lib/utils";
@@ -361,7 +362,10 @@ export function HomeView({ payload }: { payload: SitePayload }) {
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <p>{t(texts, "footer.rights", lang)}</p>
+          <div className="flex flex-col gap-3">
+            <BrandLockup />
+            <p>{t(texts, "footer.rights", lang)}</p>
+          </div>
           <div className="flex flex-wrap items-center gap-4">
             <a href="/privacy.html" className="text-subtle hover:text-fg">
               {lang === "kz" ? "Құпиялылық саясаты" : "Политика конфиденциальности"}
