@@ -34,12 +34,10 @@ export const Route = createRootRoute({
       { name: "twitter:image", content: `${SITE_URL}/og.jpg` },
     ],
     links: [
-      // Google prefers PNG favicons that are multiples of 48px
+      // Only square PNG multiples of 48px — Google ignores JPEG/SVG icons
+      { rel: "icon", href: "/favicon.ico", sizes: "48x48" },
       { rel: "icon", type: "image/png", sizes: "48x48", href: "/favicon-48.png" },
       { rel: "icon", type: "image/png", sizes: "192x192", href: "/favicon-192.png" },
-      { rel: "icon", type: "image/png", sizes: "512x512", href: "/favicon-512.png" },
-      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
-      { rel: "icon", type: "image/jpeg", href: "/images/logo.jpg" },
       { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
       { rel: "stylesheet", href: appCss },
       { rel: "manifest", href: "/manifest.webmanifest" },
@@ -63,7 +61,7 @@ export const Route = createRootRoute({
               "@type": "DrivingSchool",
               name: APP_NAME,
               url: SITE_URL,
-              logo: `${SITE_URL}/images/logo.jpg`,
+              logo: `${SITE_URL}/favicon-192.png`,
               image: `${SITE_URL}/og.jpg`,
               description: APP_DESC,
               telephone: "+77083425171",
